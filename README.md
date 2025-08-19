@@ -1,5 +1,5 @@
 # Literalura
-
+Não foi possível fazer o push do arquivo literalura-0.0.1-SNAPSHOT.jar mesmo usando o git LFS devido a algum erro sobre a capacidade de push de diretórios novos.
 <div align="center">
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
